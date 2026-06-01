@@ -1,0 +1,30 @@
+body {
+    background: linear-gradient;
+    background-color: #74ebd5;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.counter-box {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 350px;
+}
+
+.counter-value {
+    font-size: 70px;
+    font-weight: bold;
+    margin: 20px 0;
+    color: #333;
+}
+
+.btn-group-custom button {
+    width: 100px;
+    margin: 5px;
+}
